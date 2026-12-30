@@ -1,0 +1,9 @@
+.cache/
+.direnv/
+.env
+.idea/
+.pytest_cache/
+*.tar.gz
+*.tmp
+build/
+node_modules/
